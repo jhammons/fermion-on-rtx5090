@@ -1,0 +1,42 @@
+{
+  "id": "chatcmpl-77c7309ea05f4e54b2270818",
+  "object": "chat.completion",
+  "created": 1798247508,
+  "model": "neutrino-2",
+  "system_fingerprint": null,
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "5 minutes.\n\nEach machine makes 1 widget in 5 minutes, so 100 machines make 100 widgets in the same 5 minutes.",
+        "reasoning_content": "The user asks a classic riddle. Need answer. Compute: 5 machines make 5 widgets in 5 min. Each machine makes 1 widget in 5 min? Let's reason: 5 machines working together produce 5 widgets in 5 min, so rate = 1 widget/min total, or each machine 0.2 widget/min. 100 machines produce 20 widgets/min. To make 100 widgets takes 5 min. Alternatively if each machine makes one widget in 5 min, 100 machines make 100 in 5 min. Answer concise with explanation. Need maybe note assumptions: machines identical and independent, no setup. Final only."
+      },
+      "logprobs": null,
+      "finish_reason": "stop"
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 183,
+    "total_tokens": 248,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 146
+    }
+  },
+  "fermion_stats": {
+    "prompt_tokens": 65,
+    "prefill_new_tokens": 65,
+    "cached_tokens": 0,
+    "cache_source": "cold",
+    "restore_ms": 0.0,
+    "completion_tokens": 183,
+    "prefill_s": 0.042,
+    "spec_active": false,
+    "spec_mode": "off",
+    "decode_tok_s": 180.54
+  }
+}

@@ -1,0 +1,8 @@
+[fermion] Neutrino-2 ready · Fermion-KV 4-bit (GPU) · 131K ctx · off · 8 conversations at once · 5.1 GB of GPU memory kept free
+[fermion] Studio UI  : http://127.0.0.1:8000/
+[fermion] OpenAI API : http://127.0.0.1:8000/v1
+[fermion] POST /v1/chat/completions 200 · 47 in · 40 out · 169.0 tok/s · 0.82s
+[fermion] POST /v1/chat/completions 200 · 131 in · 64 out · 170.0 tok/s · 0.46s
+[fermion] POST /v1/chat/completions 200 · 74 in · 188 out · 168.6 tok/s · 1.16s
+[fermion] POST /v1/chat/completions 200 · 69 in · 73 out · 170.7 tok/s · 0.47s
+[fermion] POST /v1/chat/completions 200 · 69 in · 112 out · 170.7 tok/s · 0.70s

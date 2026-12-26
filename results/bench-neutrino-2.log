@@ -1,0 +1,9 @@
+[fermion] Downloading Neutrino-2 weights from https://huggingface.co/FermionResearch/Neutrino-2 into /home/jch/.fermion/models...
+[fermion] Downloading speculative decoding draft head from https://huggingface.co/FermionResearch/Neutrino-2-Draft into /home/jch/.fermion/models...
+
+  fermion bench · Neutrino-2
+  machine   NVIDIA GeForce RTX 5090 · Linux 7.3.4-3-MANJARO
+  runtime   fermion 0.3.37 · BF16 (GPU) · 32K ctx · draft head (chain) · loaded in 33.1s
+  prefill   2,287 tokens in 5.12s = 447 tok/s
+  decode    84 tokens, greedy, single stream = 193.1 tok/s
+

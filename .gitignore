@@ -1,0 +1,5 @@
+.venv/
+audio/
+phonon-repo/
+__pycache__/
+results/serve.pid
