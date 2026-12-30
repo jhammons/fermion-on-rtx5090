@@ -1,7 +1,7 @@
 {
-  "id": "chatcmpl-df4e4573c3514e3c8daa8d28",
+  "id": "chatcmpl-fa096bc3a6df46b6a2756e0d",
   "object": "chat.completion",
-  "created": 1798247496,
+  "created": 1798620332,
   "model": "neutrino-2",
   "system_fingerprint": null,
   "choices": [
@@ -9,8 +9,8 @@
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "The ball costs **$0.05** (5 cents). The bat costs **$1.05**.",
-        "reasoning_content": "The user asks a classic bat and ball problem. Need answer. Compute: let ball x, bat x+1.00, total 2x+1.00=1.10 => 2x=0.10 => x=0.05. Ball costs $0.05 (5 cents). Need concise. Could mention bat $1.05. Ensure no overcomplicate. Also note system says Neutrino-2 but no need. Final only."
+        "content": "The ball costs **$0.05** (5 cents).\n\nLet the ball be \\(x\\). Then the bat is \\(x + 1.00\\).  \n\\(x + (x + 1.00) = 1.10\\)  \n\\(2x = 0.10\\)  \n\\(x = 0.05\\)",
+        "reasoning_content": "The user asks a classic riddle: bat and ball cost $1.10 total, bat costs $1.00 more than ball. Need answer. Let's solve: let ball x, bat x+1.00. total 2x+1.00=1.10 => 2x=0.10 => x=0.05. Ball costs $0.05 (5 cents), bat $1.05. Need be careful: classic trick answer is $0.05 not $0.10. Provide concise explanation. Also note system says Neutrino-2 model by Fermion Research; no need mention unless relevant. Final should answer. Ensure no hidden CoT? We can give brief equation."
       },
       "logprobs": null,
       "finish_reason": "stop"
@@ -18,13 +18,13 @@
   ],
   "usage": {
     "prompt_tokens": 66,
-    "completion_tokens": 128,
-    "total_tokens": 194,
+    "completion_tokens": 241,
+    "total_tokens": 307,
     "prompt_tokens_details": {
       "cached_tokens": 0
     },
     "completion_tokens_details": {
-      "reasoning_tokens": 98
+      "reasoning_tokens": 152
     }
   },
   "fermion_stats": {
@@ -33,10 +33,11 @@
     "cached_tokens": 0,
     "cache_source": "cold",
     "restore_ms": 0.0,
-    "completion_tokens": 128,
-    "prefill_s": 11.143,
+    "completion_tokens": 241,
+    "prefill_s": 0.298,
     "spec_active": false,
     "spec_mode": "off",
-    "decode_tok_s": 180.96
+    "decode_tok_s": 400.55,
+    "queue_wait_s": 0.0
   }
 }

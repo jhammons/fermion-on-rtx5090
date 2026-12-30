@@ -1,0 +1,7 @@
+
+  fermion bench · Neutrino-2
+  machine   AMD Ryzen 9 9950X3D2 16-Core Processor (x86-AVX512-VNNI+BF16 · 16 threads) · Linux 7.3.4-3-MANJARO
+  runtime   fermion 0.3.46 · Fermion-KV 4-bit (CPU · x86-AVX512-VNNI+BF16) · 32K ctx · off · loaded in 2.4s
+  prefill   2,287 tokens in 42.77s = 53 tok/s
+  decode    99 tokens, greedy, single stream = 12.2 tok/s
+

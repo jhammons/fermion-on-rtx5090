@@ -1,7 +1,7 @@
 {
-  "id": "chatcmpl-c11160fc40394456a4daf3b1",
+  "id": "chatcmpl-e4369b4ca9b44ad28d47c756",
   "object": "chat.completion",
-  "created": 1798247509,
+  "created": 1798620334,
   "model": "neutrino-2",
   "system_fingerprint": null,
   "choices": [
@@ -9,8 +9,8 @@
       "index": 0,
       "message": {
         "role": "assistant",
-        "content": "```python\ndef fibonacci(n):\n    if n < 0:\n        raise ValueError(\"n must be non-negative\")\n\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```\n\nThis returns `0` for `n=0`, `1` for `n=1`, `1` for `n=2`, `2` for `n=3`, and so on.",
-        "reasoning_content": "The user asks for a Python function fibonacci(n) iterative handling n=0. Need answer likely code. Need consider negative n? They only specify n=0. We can include validation for negative maybe raise ValueError. Need concise. Ensure iterative. Let's craft with docstring. For n=0 return 0. If n<0 raise ValueError. Iterative loop. Maybe use a,b = 0,1; for _ in range(n): a,b=b,a+b; return a. This returns 0 for n=0, 1 for n=1, 1 for n=2. Good. Provide code block only maybe brief explanation."
+        "content": "```python\ndef fibonacci(n):\n    if n < 0:\n        raise ValueError(\"n must be non-negative\")\n    if n == 0:\n        return 0\n    a, b = 0, 1\n    for _ in range(n - 1):\n        a, b = b, a + b\n    return b\n```\n\nExample: `fibonacci(0)` returns `0`, `fibonacci(1)` returns `1`, `fibonacci(2)` returns `1`, etc.",
+        "reasoning_content": "The user asks for Python function fibonacci(n) iteratively handling n=0. Need answer likely code with explanation. Need ensure correctness: Fibonacci convention: fibonacci(0)=0, fibonacci(1)=1. Iterative. Handle negative? User only n=0. Could mention raises ValueError for negative. Need concise. No need other tools. Provide code block. Ensure not overcomplicate. Could include docstring. Need final only."
       },
       "logprobs": null,
       "finish_reason": "stop"
@@ -18,13 +18,13 @@
   ],
   "usage": {
     "prompt_tokens": 58,
-    "completion_tokens": 274,
-    "total_tokens": 332,
+    "completion_tokens": 231,
+    "total_tokens": 289,
     "prompt_tokens_details": {
       "cached_tokens": 0
     },
     "completion_tokens_details": {
-      "reasoning_tokens": 148
+      "reasoning_tokens": 97
     }
   },
   "fermion_stats": {
@@ -33,10 +33,11 @@
     "cached_tokens": 0,
     "cache_source": "cold",
     "restore_ms": 0.0,
-    "completion_tokens": 274,
-    "prefill_s": 0.041,
+    "completion_tokens": 231,
+    "prefill_s": 0.029,
     "spec_active": false,
     "spec_mode": "off",
-    "decode_tok_s": 177.9
+    "decode_tok_s": 380.61,
+    "queue_wait_s": 0.0
   }
 }

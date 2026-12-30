@@ -1,0 +1,7 @@
+
+  fermion bench · Neutrino-2
+  machine   NVIDIA GeForce RTX 5090 · Linux 7.3.4-3-MANJARO
+  runtime   fermion 0.3.46 · BF16 (GPU) · 32K ctx · draft head (chain) · loaded in 5.9s
+  prefill   2,287 tokens in 1.93s = 1,184 tok/s
+  decode    85 tokens, greedy, single stream = 270.3 tok/s
+

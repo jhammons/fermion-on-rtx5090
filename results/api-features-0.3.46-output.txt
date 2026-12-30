@@ -1,0 +1,6 @@
+streaming: {'ttft_s': 0.004, 'chunks': 41, 'total_s': 0.121, 'text_preview': '1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20'}
+tools: {"tool_calls": [{"id": "call_ae48e78cb6b446a0bd39842c", "type": "function", "function": {"name": "get_weather", "arguments": "{\"city\": \"Paris\"}"}}], "finish": "tool_calls", "s": 0.2}
+json_mode: {'valid_json_with_keys': True, 'content': '{"name":"Neutrino-2","numbers":[2,2,2]}', 's': 0.65}
+effort: {"low": {"reasoning_tokens": 76, "completion_tokens": 83, "s": 0.3, "answer_tail": "7"}, "high": {"reasoning_tokens": 102, "completion_tokens": 109, "s": 0.31, "answer_tail": "7"}}
+
+saved results/api-features.json

@@ -1,0 +1,18 @@
+[fermion] Neutrino-2 ready · Fermion-KV 4-bit (GPU) · 131K ctx · draft head (tree) · 8 conversations at once · 5.1 GB of GPU memory kept free
+[fermion] Studio UI  : http://127.0.0.1:8000/
+[fermion] OpenAI API : http://127.0.0.1:8000/v1
+[fermion] POST /v1/chat/completions 200 · 66 in · 241 out · 400.6 tok/s · 0.91s
+[fermion] POST /v1/chat/completions 200 · 65 in · 177 out · 321.1 tok/s · 0.59s
+[fermion] POST /v1/chat/completions 200 · 58 in · 231 out · 380.6 tok/s · 0.65s
+[fermion] POST /v1/chat/completions 200 · 52 in · 357 out · 351.8 tok/s · 1.05s
+[fermion] POST /v1/chat/completions 200 · 47 in · 40 out · 561.0 tok/s · 0.12s
+[fermion] POST /v1/chat/completions 200 · 131 in · 62 out · 470.1 tok/s · 0.20s
+[fermion] POST /v1/chat/completions 200 · 74 in · 188 out · 312.4 tok/s · 0.65s
+[fermion] POST /v1/chat/completions 200 · 69 in · 83 out · 305.7 tok/s · 0.30s
+[fermion] POST /v1/chat/completions 200 · 69 in · 109 out · 393.9 tok/s · 0.31s
+[fermion] POST /v1/chat/completions 200 · 215 in · 75 out · 306.8 tok/s · 1.26s
+[fermion] POST /v1/chat/completions 200 · 343 in (290 cached) · 66 out · 320.6 tok/s · 0.24s
+[fermion] stuck-detector {"action": "guard note, tools kept", "also": [], "count": 2, "detail": "run_swift_build returned the same error 2 times in a row: \"error: package 'app' at '/repo' is using swift tools version 5.9 but the installed tools version is 5.7; you should use \"", "event": "trip", "mode": "enforce", "signal": "repeat_error", "threshold": 2, "tool": "run_swift_build", "tool_calls_in_history": 2}
+[fermion] POST /v1/chat/completions 200 · 571 in (409 cached) · 320 out · 266.5 tok/s · 1.25s
+[fermion] stuck-detector {"action": "guard note, tools kept", "also": [], "count": 3, "detail": "run_swift_build returned the same error 3 times in a row: \"error: package 'app' at '/repo' is using swift tools version 5.9 but the installed tools version is 5.7; you should use \"", "event": "trip", "mode": "enforce", "signal": "repeat_error", "threshold": 2, "tool": "run_swift_build", "tool_calls_in_history": 3}
+[fermion] POST /v1/chat/completions 200 · 944 in (343 cached) · 534 out · 282.4 tok/s · 1.98s
