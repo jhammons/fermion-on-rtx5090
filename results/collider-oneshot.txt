@@ -1,0 +1,5 @@
+  ┊ thinking…
+  ┊ The user asks a simple arithmetic question. No tools needed. Answer directly. 17*23 = 17*20 + 17*3 = 340 + 51 = 391.
+  └ thought for 0.1s
+
+17 * 23 = 391.

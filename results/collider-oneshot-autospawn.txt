@@ -1,0 +1,5 @@
+  ┊ thinking…
+  ┊ The user asks simple arithmetic. No tools needed. Answer directly. 19*23 = 19*20 + 19*3 = 380+57=437. Need final concise.
+  └ thought for 0.1s
+
+437

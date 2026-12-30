@@ -116,6 +116,7 @@ The API exposes `reasoning_content` and `usage.completion_tokens_details.reasoni
 - **Docs clarifications worth requesting:** `serve --device` says "cpu (default; reference path) or mps (experimental)" but Neutrino-2 runs on GPU automatically; bench `--yarn-*` help references max_pos 40,960 while serve auto-selects 131K ctx.
 - **`--warmup` defaults to 1 token** — first-run prefill numbers are misleading without a warmup run.
 - **Production-aware flags** in `serve --help`: `--stuck-detector`, `--tool-profile`, `--api-key`, `--cors`, `--parallel`, `--session-ctx`, `--adapter`, `--max-new-ceiling`. Good enterprise-deployment signals — and the stuck detector verifiably works.
+- **Serve startup can silently stall for minutes:** with an incomplete weights cache, `serve` begins a 4.8 GB re-download with one log line and no progress display, and anything waiting on the server (Collider auto-spawn, health-polling loops) hangs indefinitely. `fermion doctor` surfaces the cause in seconds — worth a troubleshooting-doc pointer and/or a startup progress indicator. (Hit this three times during testing before spotting it.)
 
 ## Reproduce
 
